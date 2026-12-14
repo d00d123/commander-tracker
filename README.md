@@ -35,5 +35,4 @@
 
 ## License
 
-© 2026 Alex Branz. All rights reserved.  
-Unauthorized copying, modification, or redistribution is prohibited.
+MIT © 2026 Alex Branz. See [LICENSE](LICENSE).
